@@ -1,0 +1,9 @@
+[
+  { "id": 1, "SKU": "00032", "name": "Coca Cola x3l", "price": "4800" },
+  { "id": 2, "SKU": "00033", "name": "Fernet Branca x450ml", "price": "10500" },
+  { "id": 3, "SKU": "00034", "name": "Quilmes Stout x473ml", "price": "1900" },
+  { "id": 4, "SKU": "00035", "name": "Vodka Sernova x750ml", "price": "6500" },
+  { "id": 5, "SKU": "00036", "name": "Heineken x710ml", "price": "4500" },
+  { "id": 6, "SKU": "00037", "name": "Norte x1l", "price": "2500" },
+  { "id": 7, "SKU": "00038", "name": "Sprite x3l", "price": "4500" }
+]
